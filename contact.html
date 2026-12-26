@@ -1,12 +1,48 @@
 <!DOCTYPE html>
-<html><head><title>Contact | Probionix Labs</title>
-<link rel="stylesheet" href="css/style.css"></head>
-<body><div id="header"></div>
-<section class="container">
-<h2>Contact Us</h2>
-<p>Email: probionixlabs@gmail.com</p>
-<p>Location: Madurai, Tamil Nadu, India</p>
-</section>
-<footer>© 2025 Probionix Labs Pvt. Ltd.</footer>
-<script>fetch("header.html").then(r=>r.text()).then(d=>document.getElementById("header").innerHTML=d);</script>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Probionix Labs</title><meta name="description" content="Contact Probionix Labs, Madurai — call +91 88700 85579, WhatsApp +91 70107 32363, or email probionixlabs@gmail.com for products, demos and consultancy.">
+<meta property="og:title" content="Contact Us | Probionix Labs"><meta property="og:description" content="Contact Probionix Labs, Madurai — call +91 88700 85579, WhatsApp +91 70107 32363, or email probionixlabs@gmail.com for products, demos and consultancy.">
+<meta property="og:image" content="https://www.probionixlabs.com/probionix-banner.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="topbar"><div class="wrap"><span class="hide-m">📍 TBI – Thiagarajar College of Engineering, Madurai, Tamil Nadu</span><span><a href="tel:+918870085579">☎ +91 88700 85579</a> &nbsp; <a href="mailto:probionixlabs@gmail.com">✉ probionixlabs@gmail.com</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="index.html" aria-label="Probionix Labs home"><img src="logo.png" alt="Probionix Labs — Flexible Prosthetics. Smart Engineering. Future Ready."></a>
+<button class="menu-btn" onclick="document.querySelector('nav.links').classList.toggle('open')" aria-label="Open menu">☰ Menu</button>
+<nav class="links"><a class="" href="index.html">Home</a><a class="" href="about.html">Company</a><a class="" href="products.html">Products</a><a class="" href="soft-actuators.html">Soft Actuators</a><a class="" href="robotics.html">Robotics</a><a class="" href="5g-solutions.html">5G Solutions</a><a class="" href="training.html">Training</a><a class="" href="consultancy.html">Consultancy</a><a class="cta" href="contact.html">Enquire Now</a></nav>
+</div></header>
+<main><section class="page-hero"><div class="wrap"><p class="eyebrow">Probionix Labs</p><h1>Contact Us</h1><p>Talk to Probionix Labs about products, demos, consultancy, training or collaboration. We usually respond quickly on WhatsApp.</p><div class="btn-row"><a class="btn btn-primary" href="contact.html">Discuss Your Requirement</a><a class="btn btn-outline" href="https://wa.me/917010732363?text=Hello%20Probionix%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20requirement." target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section>
+<section class="section"><div class="wrap split" style="align-items:start">
+<div>
+<div class="grid" style="gap:18px">
+<div class="card contact-card"><h3>📍 Visit Us</h3><p>TBI – Thiagarajar College of Engineering<br>Madurai, Tamil Nadu, India</p></div>
+<div class="card contact-card"><h3>☎ Call / WhatsApp</h3><p><a href="tel:+918870085579">+91 88700 85579</a><br><a href="https://wa.me/917010732363" target="_blank" rel="noopener">WhatsApp: +91 70107 32363</a></p></div>
+<div class="card contact-card"><h3>✉ Email</h3><p><a href="mailto:probionixlabs@gmail.com">probionixlabs@gmail.com</a></p></div>
+<div class="card contact-card"><h3>🌐 Website</h3><p><a href="https://www.probionixlabs.com/">www.probionixlabs.com</a></p><p>CIN: U32506TN2025PTC179093</p></div>
+</div></div>
+<div class="form"><h2 style="font-size:1.7rem">Send an enquiry</h2>
+<p style="color:var(--muted)">Fill this in and it will open WhatsApp with your message ready to send — no account or password needed.</p>
+<label for="name">Your name</label><input id="name" placeholder="e.g. Dr. / Mr. / Ms. Name">
+<label for="org">Organisation (optional)</label><input id="org" placeholder="Hospital / Company / Institution">
+<label for="interest">I am interested in</label>
+<select id="interest"><option>EMG Prosthetic Leg</option><option>Digital Twin ARM Robot with Soft Grippers</option><option>Self-Sensing Soft Actuator</option><option>Soft Hydraulic Gripper (Seaweed Farming)</option><option>Water Surface Cleaning Robot</option><option>R&amp;D Consultancy / Prototype Development</option><option>Training Program</option><option>5G Technology Solutions</option><option>Collaboration / Other</option></select>
+<label for="msg">Your requirement</label><textarea id="msg" placeholder="Tell us about your application, quantity, timeline or questions..."></textarea>
+<div class="btn-row"><button class="btn btn-wa" onclick="sendWA()">💬 Send via WhatsApp</button><button class="btn btn-navy" onclick="sendMail()">✉ Send via Email</button></div>
+</div>
+</div></section>
+<script>
+function enquiryText(){var n=document.getElementById('name').value,o=document.getElementById('org').value,i=document.getElementById('interest').value,m=document.getElementById('msg').value;
+return 'Hello Probionix Labs,\n\nName: '+n+(o?'\nOrganisation: '+o:'')+'\nInterested in: '+i+'\n\nRequirement:\n'+m;}
+function sendWA(){window.open('https://wa.me/917010732363?text='+encodeURIComponent(enquiryText()),'_blank');}
+function sendMail(){window.location.href='mailto:probionixlabs@gmail.com?subject='+encodeURIComponent('Enquiry: '+document.getElementById('interest').value)+'&body='+encodeURIComponent(enquiryText());}
+</script>
+</main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><img class="foot-logo" src="logo.png" alt="Probionix Labs official logo"><h3>PROBIONIX LABS</h3><p>Innovative soft robotics solutions — from research to real-world impact. Flexible prosthetics, intelligent automation and embedded systems, engineered in Madurai, India.</p></div>
+<div><h3>Explore</h3><p><a href="about.html">Company</a><br><a href="products.html">Products</a><br><a href="robotics.html">Robotics</a><br><a href="5g-solutions.html">5G Solutions</a></p></div>
+<div><h3>Services</h3><p><a href="consultancy.html">R&amp;D Consultancy</a><br><a href="training.html">Training Programs</a><br><a href="soft-actuators.html">Soft Actuator Technology</a><br><a href="contact.html">Contact Us</a></p></div>
+<div><h3>Talk to us</h3><p>TBI – Thiagarajar College of Engineering<br>Madurai, Tamil Nadu, India<br><a href="tel:+918870085579">+91 88700 85579</a><br><a href="https://wa.me/917010732363">WhatsApp: +91 70107 32363</a><br><a href="mailto:probionixlabs@gmail.com">probionixlabs@gmail.com</a></p></div>
+</div><div class="copyright"><span>© 2026 Probionix Labs Pvt. Ltd. All rights reserved.</span><span>CIN: U32506TN2025PTC179093</span></div></div></footer>
+<a class="wa-float" href="https://wa.me/917010732363?text=Hello%20Probionix%20Labs%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener">💬 WhatsApp Us</a>
 </body></html>
