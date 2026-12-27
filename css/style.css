@@ -47,3 +47,16 @@ footer .foot-logo{background:#fff;border-radius:14px;padding:10px;width:150px;ma
 .award h3{font-size:1.38rem;margin-top:8px}
 .award p{font-size:1.04rem;line-height:1.7;color:#33415c}
 .award strong{font-size:.86rem}
+/* Products: show every image in full, never cropped */
+.product img{height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff;padding:10px}
+.product video{height:auto;aspect-ratio:4/3;object-fit:contain;background:#0b1b33}
+.product a.media-link{display:block;background:#fff}
+.product .view-full{display:block;text-align:center;font-size:.82rem;color:var(--muted);padding:6px 0 10px;background:#fff}
+figure img.full-img{height:auto;max-height:440px;object-fit:contain;background:#fff;padding:12px;border:1px solid var(--line);border-bottom:0}
+nav.links a{font-size:.92rem;padding:8px 9px}
+@media(max-width:1180px){nav.links a{font-size:.86rem;padding:7px 7px}}
+/* Recheck: no image is cropped by its frame anywhere */
+.tech-img{height:auto;aspect-ratio:4/3;object-fit:contain;background:#eef4fb;padding:6px}
+.photo{object-fit:contain;background:#eef4fb}
+.hero-card img{object-fit:contain;background:#fff}
+figure img{object-fit:contain;background:#fff}
